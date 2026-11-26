@@ -94,7 +94,7 @@ List each change and the reason, or write "None". NONE
 
 ## Continuous integration (optional)
 
-Repository link or screenshot of a passing run:
+Repository link or screenshot of a passing run: <https://github.com/iliyanCoding/test-first-development-with-ai>
 
 ## Declaration
 
