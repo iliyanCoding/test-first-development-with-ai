@@ -1,0 +1,13 @@
+Write Python classes for a library that lends out items. There should be an Item
+class that stores an ID number and a title, and two subclasses, Book and DVD.
+A Book also stores its author and a DVD stores its length in hours.
+
+Each item can be checked out with check_out(date) and checked back in with
+check_in(date), where the dates are datetime.date objects. If someone tries to
+check out an item that is already checked out, the method should return False.
+
+Books can be borrowed for two weeks and DVDs for one week. If an item is
+returned late, check_in should return the fine: 20 cent for each day a book is
+late and 1 euro for each day a DVD is late.
+
+Add a display() method that prints the details of the item.
