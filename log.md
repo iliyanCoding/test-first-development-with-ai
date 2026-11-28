@@ -95,6 +95,8 @@ List each change and the reason, or write "None". NONE
 ## Continuous integration (optional)
 
 Repository link or screenshot of a passing run: <https://github.com/iliyanCoding/test-first-development-with-ai>
+Passing run: <https://github.com/iliyanCoding/test-first-development-with-ai/actions/runs/46172823200>
+(The workflow file was not on Canvas so I added my own)
 
 ## Declaration
 
